@@ -2,5 +2,8 @@
 
 Listor över officiella dokument som ska hämtas till `dokument/`, kartlagda mot NVM:s artikelnummer (Geins-feeden 2026-12-16).
 
-- `husqvarna-dokument.tsv` – 179 PDF:er från husqvarna.com/se (supportsidornas och produktsidornas strukturerade data). Adress: `https://www.husqvarna.com/hbd/tdrdownload/v2/` + sökväg. Typ: OM = bruksanvisning, AI = monteringsanvisning, QG = snabbguide. Täcker 166 av 315 Husqvarna-artiklar.
-- `warn-dokument.tsv` – 24 dokument på literature.warn.com (FlippingBook). PDF:en hämtas via en tidsbegränsad länk från dokumentsidan.
+- `husqvarna-dokument.tsv` – 179 PDF:er från husqvarna.com/se (hämtade, se dokument/husqvarna). `husqvarna-saknas.tsv` – 149 artiklar utan dokument.
+- `warn-dokument.tsv` – 24 dokument på literature.warn.com (FlippingBook, tidsbegränsad länk).
+- `polaris-kit.tsv` – 287 kitinstruktioner från Polaris STOP Site (Kit Instructions), täcker 290 av 528 Polaris-artiklar. Filer på `https://www.polarisdealers.com//DealerExtranet/Files/Kits/KitInstructions/` + fil.
+- `ironbaltic-dokument.tsv` – monteringsanvisning (ENG) för alla 49 Iron Baltic-koder. Filer på `https://ironbaltic.com/static/pim/public/product-files/` + sökväg.
+- `kolpin-utredning.md` – vad som går att beställa och vad som har utgått.
